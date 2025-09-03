@@ -1,0 +1,117 @@
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+
+body {
+font-family: 'Arial', sans-serif;
+background: linear-gradient(135deg, #1e3c72, #2a5298);
+color: white;
+min-height: 100vh;
+padding: 20px;
+}
+
+.container {
+max-width: 500px;
+margin: 50px auto;
+background: rgba(255, 255, 255, 0.1);
+backdrop-filter: blur(10px);
+border-radius: 20px;
+padding: 30px;
+box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+text-align: center;
+margin-bottom: 30px;
+font-size: 2.2em;
+text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.search-box {
+position: relative;
+margin-bottom: 20px;
+}
+
+#searchInput {
+width: 100%;
+padding: 15px 20px;
+font-size: 18px;
+border: none;
+border-radius: 15px;
+background: rgba(255, 255, 255, 0.9);
+color: #333;
+outline: none;
+transition: all 0.3s ease;
+}
+
+#searchInput:focus {
+transform: scale(1.02);
+box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.suggestions {
+margin-top: 15px;
+min-height: 50px;
+}
+
+.suggestion-item {
+background: rgba(255, 255, 255, 0.15);
+margin: 8px 0;
+padding: 12px 18px;
+border-radius: 12px;
+cursor: pointer;
+transition: all 0.3s ease;
+border-left: 4px solid transparent;
+animation: slideIn 0.3s ease;
+}
+
+.suggestion-item:hover {
+background: rgba(255, 255, 255, 0.25);
+transform: translateX(10px);
+border-left-color: #00ff88;
+}
+
+.no-results {
+text-align: center;
+color: rgba(255, 255, 255, 0.7);
+font-style: italic;
+padding: 20px;
+}
+
+.team-badge {
+display: inline-block;
+padding: 2px 8px;
+border-radius: 8px;
+font-size: 12px;
+margin-left: 10px;
+font-weight: bold;
+}
+
+.real-madrid { background: #ffc72c; color: #000; }
+.barcelona { background: #a50044; color: #fff; }
+.liverpool { background: #c8102e; color: #fff; }
+.bayern { background: #dc052d; color: #fff; }
+.psg { background: #004170; color: #fff; }
+.city { background: #6cabdd; color: #fff; }
+
+@keyframes slideIn {
+from {
+opacity: 0;
+transform: translateY(-10px);
+}
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+
+.footer {
+text-align: center;
+margin-top: 30px;
+color: rgba(255, 255, 255, 0.6);
+font-size: 14px;
+}
